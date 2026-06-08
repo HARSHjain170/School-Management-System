@@ -1,0 +1,142 @@
+
+<!--A Design by W3layouts 
+Author: W3layout
+Author URL: http://w3layouts.com
+License: Creative Commons Attribution 3.0 Unported
+License URL: http://creativecommons.org/licenses/by/3.0/
+-->
+<!DOCTYPE html>
+<html>
+<?php include './inc/head-jsfiles.php'; ?>
+<body>
+	<!--header-->
+		<?php include './inc/header.php'; ?>
+	<!--header-->
+		<div class="banner-w3agile">
+			<div class="container">
+				<h3><a href="index.html">Home</a> / <span>Courses</span></h3>
+			</div>
+		</div>
+		<div class="serach-w3agile">
+			<div class="container">
+				<h3 class="tittle2">Search Courses</h3>
+				<div class="place-grids">
+					<div class="col-md-2 place-grid">
+						<select class="sel">
+							<option value="">Categories</option>
+						</select>
+					</div>
+					<div class="col-md-2 place-grid">
+						<select class="sel">
+							<option value="">Course Tags</option>
+						</select>
+					</div>
+					<div class="col-md-2 place-grid">
+						<select class="sel">
+							<option value="">Discipline</option>
+						</select>
+					</div>
+					<div class="col-md-2 place-grid">
+						<select class="sel">
+							<option value="">Duration</option>
+						</select>
+					</div>
+					<div class="col-md-4 place-grid">
+						<form action="#" method="post">
+							<input type="submit" value="Search">
+						</form>
+					</div>
+					<div class="clearfix"></div>
+				</div>
+			</div>
+		</div>
+
+		<!--content-->
+		<div class="content">
+			<div class="courses-w3ls">
+				<div class="container">
+					<h2 class="tittle">Our Courses</h2>
+					<div class="course-grids">
+						<div class="col-md-6 course-grid">
+							<div class="mask">
+								<img src="images/c1.jpg" class="img-responsive zoom-img" />
+							</div>
+						</div>
+						<div class="col-md-6 course-grid1 gri">
+							<h4>BCA</h4>
+							<p>Moon school</p>
+							<p>Moon school</p>
+							<ul class="grid-part">
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Praesent vestibulum molestie lacus</li>
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Donec sagittis interdum tellusplacerat adipiscing</li>
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Nulla consectetur adipiscing</li>
+							</ul>
+						</div>
+						<div class="clearfix"></div>
+					</div>
+					<div class="course-grids">
+						<div class="col-md-6 course-grid1">
+							<h4>BCOM</h4>
+							<p>Moon school</p>
+							<p>Moon school</p>
+							<ul class="grid-part">
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Praesent vestibulum molestie lacus</li>
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Donec sagittis interdum tellusplacerat adipiscing</li>
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Nulla consectetur adipiscing</li>
+							</ul>
+						</div>
+						<div class="col-md-6 course-grid gri">
+							<div class="mask">
+								<img src="images/c2.jpg" class="img-responsive zoom-img" />
+							</div>
+						</div>
+						<div class="clearfix"></div>
+					</div>
+					<div class="course-grids">
+						<div class="col-md-6 course-grid">
+							<div class="mask">
+								<img src="images/c3.jpg" class="img-responsive zoom-img" />
+							</div>
+						</div>
+						<div class="col-md-6 course-grid1 gri">
+							<h4>MCOM</h4>
+							<p>	 ipsum dolor sit amet, consectetuer adipiscing elit. Suspendisse et justo. Praesent mattis commodo augue. Aliquam ornare hendrerit augue. Cras tellus. In pulvinar lectus a est. Curabitur eget orci.</p>
+							<p>Moon school</p>
+							<ul class="grid-part">
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Praesent vestibulum molestie lacus</li>
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Donec sagittis interdum tellusplacerat adipiscing</li>
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Nulla consectetur adipiscing</li>
+							</ul>
+						</div>
+						<div class="clearfix"></div>
+					</div>
+					<div class="course-grids">
+						<div class="col-md-6 course-grid1">
+							<h4>NURSING</h4>
+							<p>Moon school</p>
+							<p>Moon school</p>
+							<ul class="grid-part">
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Praesent vestibulum molestie lacus</li>
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Donec sagittis interdum tellusplacerat adipiscing</li>
+								<li><i class="glyphicon glyphicon-ok-sign"> </i>Nulla consectetur adipiscing</li>
+							</ul>
+						</div>
+						<div class="col-md-6 course-grid gri">
+						<div class="mask">
+								<img src="images/c4.jpg" class="img-responsive zoom-img" />
+							</div>
+						</div>
+						<div class="clearfix"></div>
+					</div>
+				</div>
+			</div>
+		</div>	
+		<!--content-->
+		<!--footer-->
+			<?php include './inc/footer.php'; ?>
+			<!---copy--->
+
+
+				
+</body>
+</html>
